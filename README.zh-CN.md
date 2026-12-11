@@ -6,7 +6,7 @@
 
 <p align="center"><a href="README.md">English</a> · 简体中文</p>
 
-<p align="center"><strong>把新闻读明白</strong><br />聚合你主动订阅的新闻源，用 AI 提炼每日重点，并保留每一条原始来源。</p>
+<p align="center"><strong>我的新闻，我做主</strong><br />只看你主动订阅的新闻源，没有推荐流，也没有算法替你决定。用 AI 提炼每日重点，并保留每一条原始来源。</p>
 
 <p align="center">
   <a href="https://github.com/mrjas0n/reado-rss-reader-releases/releases/latest/download/reado-setup.exe"><strong>下载 Windows 客户端</strong></a>
@@ -29,7 +29,7 @@
 - **每条都有来源**：摘要带 `[n]` 引用，点击即可回到原始新闻；只基于你的订阅，不编造外部信息。
 - **跨设备同步**：登录后同步订阅、分类与已读/星标状态；只同步这些元数据，新闻正文不上传。
 - **本地优先**：数据默认保存在本机 SQLite；启动时与运行期间按设置间隔自动备份（最多保留 6 份），也可随时手动备份/恢复。
-- **桌面体验**：三栏阅读界面、全文搜索、Reader 正文抽取、隐藏源、多种主题、系统托盘常驻、系统代理/直连。
+- **桌面体验**：三栏阅读界面、全文搜索、Reader 正文抽取、隐藏源、12 套内置主题（GitHub、Material、Nord 等）、系统托盘常驻、系统代理/直连。
 
 ## 下载
 
@@ -59,4 +59,4 @@ Windows 安装版：
 
 ---
 
-<sub>READO · RSS READER — A news aggregator you control. · <a href="README.md">English</a></sub>
+<sub>READO · RSS READER — 我的新闻，我做主 · <a href="README.md">English</a></sub>

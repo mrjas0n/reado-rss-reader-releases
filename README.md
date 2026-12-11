@@ -4,7 +4,7 @@
 
 <h1 align="center">Reado</h1>
 
-<p align="center"><strong>Read the news clearly</strong><br />Aggregate the sources you choose, let AI distill the day's key stories, and keep every original source.</p>
+<p align="center"><strong>My news, my rules.</strong><br />Only the sources you subscribe to — no recommendation feed, no algorithm. AI distills the day's key stories, and every original source stays with the story.</p>
 
 <p align="center">
   <a href="https://github.com/mrjas0n/reado-rss-reader-releases/releases/latest/download/reado-setup.exe"><strong>Download for Windows</strong></a>
@@ -29,7 +29,7 @@ Reado serves only the sources you subscribe to. No recommendation feed engineere
 - **Every claim has a source**: Summaries include `[n]` citations that link back to the original story; grounded only in your subscriptions, with no invented facts.
 - **Cross-device sync**: Sign in to sync subscriptions, categories, and read/starred state; only this metadata syncs — article text is never uploaded.
 - **Local-first**: Data lives in local SQLite by default; automatic backups run at your chosen interval (up to 6 kept), with manual backup and restore available at any time.
-- **Desktop experience**: Three-column reading, full-text search, Reader extraction, hidden feeds, multiple themes, system tray, system proxy/direct connection.
+- **Desktop experience**: Three-column reading, full-text search, Reader extraction, hidden feeds, 12 built-in themes (GitHub, Material, Nord and more), system tray, system proxy/direct connection.
 
 ## Download
 
@@ -59,4 +59,4 @@ This repository hosts Reado's desktop release artifacts: installers, update sign
 
 ---
 
-<sub>READO · RSS READER — A news aggregator you control. · <a href="README.zh-CN.md">简体中文</a></sub>
+<sub>READO · RSS READER — My news, my rules. · <a href="README.zh-CN.md">简体中文</a></sub>
