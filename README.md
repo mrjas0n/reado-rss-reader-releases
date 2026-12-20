@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://reado.geoye.com/assets/reado-icon.png" width="96" alt="Reado app icon" />
+  <img src="assets/reado-icon-rounded.png" width="96" alt="Reado app icon" />
 </p>
 
 <h1 align="center">Reado</h1>

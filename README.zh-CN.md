@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://reado.geoye.com/assets/reado-icon.png" width="96" alt="瑞读 reado 图标" />
+  <img src="assets/reado-icon-rounded.png" width="96" alt="瑞读 reado 图标" />
 </p>
 
 <h1 align="center">瑞读 reado</h1>
